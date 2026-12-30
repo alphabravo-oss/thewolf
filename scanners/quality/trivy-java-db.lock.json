@@ -2,7 +2,7 @@
   "schemaVersion": "wolf.scanners/vulnerability-db-lock/v1",
   "provider": "trivy",
   "repository": "ghcr.io/aquasecurity/trivy-java-db",
-  "digest": "sha256:81112bc7e5c30046b289bd9e3a4a68f63280187c1f514480fc98fb4a89d2a49b",
-  "recordedAt": "2026-11-13T12:28:48Z",
-  "expiresAt": "2026-11-21T12:28:48Z"
+  "digest": "sha256:d189144c38fafc907e07c7884e7c2abc08689acd9e46cc267f57d1dba95c1f84",
+  "recordedAt": "2026-12-30T12:06:25Z",
+  "expiresAt": "2027-01-07T12:06:25Z"
 }
